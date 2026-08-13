@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloudflare Website</title>
+</head>
+
+<body>
+
+    <h1>Hello from Cloudflare!</h1>
+
+    <p>My first website deployed using Cloudflare Pages.</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="message"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText =
+                "Deployment is working successfully!";
+        }
+    </script>
+
+</body>
+</html>
